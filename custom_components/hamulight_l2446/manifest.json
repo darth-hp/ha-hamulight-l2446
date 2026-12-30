@@ -1,0 +1,13 @@
+{
+  "domain": "hamulight_l2446",
+  "name": "Hamulight Apex L2446",
+  "codeowners": ["@darth-hp"],
+  "config_flow": true,
+  "dependencies": ["radio_frequency"],
+  "documentation": "https://github.com/darth-hp/ha-hamulight-l2446",
+  "integration_type": "device",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/darth-hp/ha-hamulight-l2446/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

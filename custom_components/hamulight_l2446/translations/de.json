@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Hamulight Apex L2446 einrichten",
+        "description": "Wähle eine **2-FSK**-Sender-Entity (z. B. `CC1101 2-FSK 25kHz TX`). Wenn `rf_key` leer bleibt und eine Empfänger-Entity gewählt ist, startet automatisch die Key-Erkennung.",
+        "data": {
+          "name": "Name",
+          "tx_entity": "2-FSK Sender (radio_frequency)",
+          "rx_entity": "RX Sniffer (radio_frequency, optional)",
+          "rx_switch_entity": "RX Sniffer Schalter (switch, optional)",
+          "frequency_hz": "TX-Frequenz in Hz (Quarz-Offset hier kompensierbar)",
+          "rf_key": "24-Bit Key (24 Bits mit Komma oder 6-stellig Hex, optional bei RX)"
+        }
+      },
+      "sniff_key": {
+        "title": "Fernbedienungs-Key erkennen",
+        "description": "Klicke auf **Absenden** und drücke innerhalb von 15 Sekunden eine Taste auf der originalen Hamulight-L2446-Fernbedienung."
+      }
+    },
+    "error": {
+      "rf_key_or_rx_required": "Bitte einen 24-Bit `rf_key` angeben oder eine RX-Sniffer-Entity auswählen.",
+      "invalid_rf_key": "Ungültiger `rf_key`: erwartet 24 Bits mit Komma (`1,1,0,...`) oder 6 Hex-Zeichen (z. B. `A1B2C3`).",
+      "no_key_detected": "Kein gültiges Hamulight-Signal empfangen. Bitte erneut versuchen."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Hamulight Apex L2446 anpassen",
+        "data": {
+          "tx_entity": "2-FSK Sender (radio_frequency)",
+          "rx_entity": "RX Sniffer (radio_frequency, optional)",
+          "rx_switch_entity": "RX Sniffer Schalter (switch, optional)",
+          "frequency_hz": "TX-Frequenz in Hz",
+          "rf_key": "24-Bit Key"
+        }
+      }
+    },
+    "error": {
+      "invalid_rf_key": "Ungültiger `rf_key`: erwartet 24 Bits mit Komma (`1,1,0,...`) oder 6 Hex-Zeichen (z. B. `A1B2C3`)."
+    }
+  },
+  "entity": {
+    "button": {
+      "pairing": {
+        "name": "Pairing"
+      },
+      "detect_key": {
+        "name": "Key erkennen"
+      }
+    }
+  }
+}

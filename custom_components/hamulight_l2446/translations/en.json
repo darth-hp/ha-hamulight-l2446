@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Hamulight Apex L2446",
+        "description": "Select a **2-FSK** `radio_frequency` transmitter entity (e.g. `CC1101 2-FSK 25kHz TX`). Leave `rf_key` empty with a receiver selected to sniff the key automatically.",
+        "data": {
+          "name": "Name",
+          "tx_entity": "2-FSK transmitter (radio_frequency)",
+          "rx_entity": "RX sniffer (radio_frequency, optional)",
+          "rx_switch_entity": "RX sniffer switch (switch, optional)",
+          "frequency_hz": "TX frequency in Hz (crystal offset compensation)",
+          "rf_key": "24-bit key (comma-separated bits or 6 hex chars, optional with RX)"
+        }
+      },
+      "sniff_key": {
+        "title": "Detect remote key",
+        "description": "Click **Submit** and press any button on the original Hamulight L2446 remote within 15 seconds."
+      }
+    },
+    "error": {
+      "rf_key_or_rx_required": "Provide a 24-bit `rf_key` or select an RX sniffer entity.",
+      "invalid_rf_key": "Invalid `rf_key`: expected 24 comma-separated bits or 6 hex chars (e.g. `A1B2C3`).",
+      "no_key_detected": "No valid Hamulight signal received. Please try again."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Hamulight Apex L2446",
+        "data": {
+          "tx_entity": "2-FSK transmitter (radio_frequency)",
+          "rx_entity": "RX sniffer (radio_frequency, optional)",
+          "rx_switch_entity": "RX sniffer switch (switch, optional)",
+          "frequency_hz": "TX frequency in Hz",
+          "rf_key": "24-bit key"
+        }
+      }
+    },
+    "error": {
+      "invalid_rf_key": "Invalid `rf_key`: expected 24 comma-separated bits or 6 hex chars (e.g. `A1B2C3`)."
+    }
+  },
+  "entity": {
+    "button": {
+      "pairing": {
+        "name": "Pairing"
+      },
+      "detect_key": {
+        "name": "Detect key"
+      }
+    }
+  }
+}
